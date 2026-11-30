@@ -87,7 +87,6 @@ Utilizar arquivos CSS externos e contemplar:
 - Border-radius e sombras.
 - Pseudoclasse `:hover`, transições e efeitos visuais.
 - Estilização de tabelas, formulários e modais.
-- Responsividade para computadores e celulares.
 
 ### Etapa 06 — JavaScript
 

@@ -35,6 +35,6 @@
 |Vinicius Guilherme Netto de Godoi|[Prova 01](./prova_01.pdf)<br>[Anexo 01 - requisitos](./ANEX1documentacao.doc)|
 
 ## Entrega
-- Repositório privado do github convide os professores como colaboradores.
+- Repositório privado do github convide os professores como colaboradores wellifabio@hotmail.com e robsonbsouzaa.
 - Pode ignorar as instruções de entrega do enunciado, não precisa compactar .zip nada na prova, acrescente os arquivos diretamente no repositório inclusive o Anexo 01 em .docx.
 - [Exemplo de entrega](https://github.com/wellifabio/senai_dentista_fullstack_2026.git)

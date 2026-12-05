@@ -15,6 +15,13 @@ Vamos supor que temos estes valores
 #### Juros compostos
 Formula `M = C · (1 + i)ᵗ`
 <br>![Juros](./juros.png)
+
+#### Prompt para o GPT
+```txt
+Faça uma simulação deixando 150 mil reias guardados por 30 anos em uma caixinha com 100% do CDI de hoje, qual seria o montante, mostre com gráfico
+```
+
+
 ## Atividade 01 - Um gráfico
 Digite ou transcreva com IA a seguinte planilha:
 <br>![Graos](./graos.png)

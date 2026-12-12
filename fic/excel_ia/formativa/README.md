@@ -6,7 +6,7 @@ Uma concessionária deseja fazer uma análise de comissões e vendedores, com da
 A partir da planilha a seguir:
 - 1 Transcreva com auxílio de uma IA (GPT Brasil) por exemplo.
 <br>![Comissoes](./concessionaria.png)
-- 2 Calcule a comissão de 5%
+- 2 Calcule a comissão de 5% sobre o **preço**
 - 3 Abaixo da columa **Comissão**, calcule as estatísticas de Comissões (**média**, **máximo** e **mínimo**).
 <br>![Comissoes](./estatisticas.png)
 - 4 Acrescente uma nova culuna chamada **status**, marque "Ok" para quem estiver maior ou igual a média e "Alerta" para os que estiverem abaixo da média.

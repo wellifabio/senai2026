@@ -12,7 +12,7 @@ A partir da planilha a seguir:
 - 4 Acrescente uma nova coluna chamada **status**, marque "Ok" para quem estiver maior ou igual a média e "Alerta" para os que estiverem abaixo da média.
 <br>![Comissoes](./status.png)
 - Utilize a função **SE()** e congelando **F4** a célula da **média** **$G$37**.
-- 5 Faça alguns gráficos, pelo menos dois comparando o vendedores comissões e status
+- 5 Faça alguns gráficos, pelo menos dois, um comparando vendedores e comissões e outro comparando Veículos e preços
 
 
 ## Entrega

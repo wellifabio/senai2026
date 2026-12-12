@@ -1,0 +1,19 @@
+# Avaliação Formativa
+## Contextualização
+Uma concessionária deseja fazer uma análise de comissões e vendedores, com dados de 2025 de suas filiais em várias cidades na nossa região.
+
+## Desafio
+A partir da planilha a seguir:
+- 1 Transcreva com auxílio de uma IA (GPT Brasil) por exemplo.
+<br>![Comissoes](./concessionaria.png)
+- 2 Calcule a comissão de 5%
+- 3 Abaixo da columa **Comissão**, calcule as estatísticas de Comissões (**média**, **máximo** e **mínimo**).
+<br>![Comissoes](./estatisticas.png)
+- 4 Acrescente uma nova culuna chamada **status**, marque "Ok" para quem estiver maior ou igual a média e "Alerta" para os que estiverem abaixo da média.
+<br>![Comissoes](./status.png)
+- Utiulize a função SE() e congele **F4** a célula da média.
+- 5 Faça alguns gráficos, pelo menos dois comparando o vendedores comissões e status
+
+
+## Entrega
+Copie os gráficos e envie para o email do professor **wellington.martins2@senaisp.edu.br**

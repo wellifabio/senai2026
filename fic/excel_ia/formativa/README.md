@@ -9,9 +9,9 @@ A partir da planilha a seguir:
 - 2 Calcule a comissão de 5% sobre o **preço**
 - 3 Abaixo da columa **Comissão**, calcule as estatísticas de Comissões (**média**, **máximo** e **mínimo**).
 <br>![Comissoes](./estatisticas.png)
-- 4 Acrescente uma nova culuna chamada **status**, marque "Ok" para quem estiver maior ou igual a média e "Alerta" para os que estiverem abaixo da média.
+- 4 Acrescente uma nova coluna chamada **status**, marque "Ok" para quem estiver maior ou igual a média e "Alerta" para os que estiverem abaixo da média.
 <br>![Comissoes](./status.png)
-- Utiulize a função SE() e congele **F4** a célula da média.
+- Utilize a função **SE()** e congelando **F4** a célula da **média** **$G$37**.
 - 5 Faça alguns gráficos, pelo menos dois comparando o vendedores comissões e status
 
 

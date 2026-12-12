@@ -18,5 +18,13 @@ A partir da planilha a seguir:
 <br>![Veículos](./veiculos.png)
 - Utilize tabela dinâmica para resumir os veículos e preços
 
+## Análise com IA
+Copie e cole a primeira imagem sem os cálculos de comissão, estatísticas e status, cole no GPT Brasil ou em outra IA que preferir com o seguinte **Propt**
+
+```txt
+Transcreva e faça uma análise com dois gráficos um de vendedores e comissões e outro de veículos e preços
+```
+Verifique os resultados e compare com os seus gráficos, veja se você concorda com o a análise feita pela IA.
+
 ## Entrega
 Copie os gráficos e envie para o email do professor **wellington.martins2@senaisp.edu.br**
